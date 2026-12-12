@@ -1,14 +1,34 @@
-# PerfilUsuario
+# Taller Clase 05 - Perfil de usuario
 
-Clase 05: perfil con avatar, edición de nombre, contador y logros; estado guardado al recrear la Activity.
+**Estudiante:** Carlos Manuel Botero Patiño
 
-## Abrir y ejecutar
-Abrir esta carpeta (la que contiene settings.gradle.kts) en Android Studio. Usar el JDK integrado de Android Studio y el SDK 37 instalado. Sincronizar Gradle y ejecutar app.
+## Descripción
 
-Compilar: `gradlew.bat assembleDebug`. Pruebas locales: `gradlew.bat testDebugUnitTest`.
+Aplicación desarrollada en Kotlin y Jetpack Compose que permite visualizar y editar un perfil de usuario.
 
-## Entrega
-Revisar ANALISIS.md o ANALISIS_MVVM.md, y completar capturas y reflexión personal. Los casos esperados no son evidencia de ejecución.
+## Funcionalidades
 
-## GitHub
-Crear un repositorio para esta carpeta. Incluir fuentes, Gradle Wrapper, README, análisis y capturas. El .gitignore excluye build, .gradle, .idea y local.properties. No subir el directorio padre de todos los talleres como si fuera una sola app.
+- Visualización del nombre y las iniciales del usuario.
+- Edición del nombre.
+- Contador de publicaciones.
+- Registro de nuevos logros.
+- Validación de campos vacíos.
+- Conservación del estado al girar la pantalla.
+
+## Conceptos utilizados
+
+- Componentes de Jetpack Compose.
+- Manejo de estados con `rememberSaveable`.
+- Distribución de elementos mediante Column, Row y Box.
+- Uso de Modifier.
+- Animaciones con AnimatedVisibility.
+
+## Ejecución
+
+Abrir el proyecto en Android Studio y ejecutar la aplicación en un emulador o dispositivo Android.
+
+## Documentación
+
+- [Análisis del taller](ANALISIS.md)
+- [Pruebas de funcionamiento](VERIFICACION_EMULADOR.md)
+- [Capturas de pantalla](capturas/)

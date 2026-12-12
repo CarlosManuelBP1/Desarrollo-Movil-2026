@@ -1,16 +1,36 @@
-# Verificación real — 12 de diciembre de 2026
+# Pruebas de funcionamiento
 
-Dispositivo: emulador Medium_Phone_API_36.0. APK debug generado con Gradle.
+**Fecha:** 12 de diciembre de 2026.
 
-| Comprobación | Resultado | Evidencia |
-|---|---|---|
-| Abrir MainActivity | Correcto; perfil visible | capturas/01_perfil.png |
-| Pulsar + cinco veces y rotar a horizontal | El contador conserva 5 | capturas/02_rotacion_contador_5.png |
-| Editar nombre, borrar todo y guardar | Muestra Usuario sin nombre | capturas/03_nombre_vacio.png |
-| Escribir Prueba de estado y agregar logro | La lista muestra el nuevo elemento | capturas/04_logro_agregado.png |
+**Dispositivo:** Emulador Android API 36.
 
-Los resultados se comprobaron mediante la jerarquía de accesibilidad del emulador y capturas reales. Se restauró su configuración de rotación automática después de la prueba.
+## Resultados
 
-Al iniciar el emulador apareció una espera de System UI; se esperó a que respondiera y las comprobaciones anteriores se realizaron después. No se observó ese diálogo como error de la aplicación.
+| Prueba | Resultado |
+|---|---|
+| Inicio de la aplicación | El perfil se muestra correctamente. |
+| Rotación de pantalla | El contador conserva su valor de 5. |
+| Validación del nombre vacío | Se muestra Usuario sin nombre. |
+| Agregar un logro | El nuevo elemento aparece en la lista. |
 
-No se ejecutó aquí el experimento comparativo con una versión defectuosa de remember/mutableListOf. Esa evidencia y la reflexión personal siguen pendientes según ANALISIS.md.
+## Evidencias
+
+### Perfil inicial
+
+![Perfil inicial](capturas/01_perfil.png)
+
+### Conservación del contador al girar la pantalla
+
+![Rotación de pantalla](capturas/02_rotacion_contador_5.png)
+
+### Validación del nombre vacío
+
+![Nombre vacío](capturas/03_nombre_vacio.png)
+
+### Registro de un nuevo logro
+
+![Nuevo logro](capturas/04_logro_agregado.png)
+
+## Alcance
+
+Estas pruebas corresponden a la versión actual de la aplicación. La comparación experimental entre `remember` y `rememberSaveable` todavía no se ha realizado.

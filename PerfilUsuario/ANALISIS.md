@@ -1,21 +1,49 @@
-# Clase 05 — Perfil de usuario
+# Análisis - Taller Clase 05
 
-## Implementación
-El nombre, borrador, contador, edición y logros usan rememberSaveable. Los logros son una ArrayList<String> pequeña guardable en Bundle y se actualizan por reasignación: logros = ArrayList(logros + nuevoLogro). No hay una lista mutable que cambie silenciosamente sin notificar al estado observable. El contador no baja de cero. El nombre vacío se normaliza a Usuario sin nombre. Las iniciales se generan desde el nombre. AnimatedVisibility muestra el formulario.
+## Manejo del estado
 
-## Diagnóstico técnico del bug del enunciado
-Mutar una mutableListOf dentro de remember no constituye por sí mismo una escritura de estado de Compose. Reasignar el valor de mutableStateOf sí notifica el cambio. remember conserva objetos durante recomposiciones; rememberSaveable puede restaurar el estado desde el Bundle cuando se recrea la Activity. Esto no sustituye una base de datos para información permanente.
+En Jetpack Compose es importante manejar correctamente el estado de los componentes para que la interfaz se actualice cuando cambian los datos.
 
-## Modifier
-- clip(CircleShape) antes de background recorta el fondo del avatar.
-- fillMaxWidth en Card ocupa el ancho disponible; padding dentro del contenido separa texto y bordes.
-- padding del Scaffold evita que el contenido quede detrás de las barras del sistema; después se añade el margen visual de 24 dp.
+En esta aplicación se utiliza `rememberSaveable` para conservar el nombre, el contador de publicaciones y la lista de logros cuando se vuelve a crear la Activity.
 
-## Evidencia y reflexión pendientes
-- Predicción personal: escribir lo que se esperaba, indicando si se hace después de conocer la solución.
-- Captura de perfil estático y de nombre vacío.
-- En una copia experimental, usar remember { mutableListOf(...) }, registrar el síntoma y devolver la implementación corregida. No introducir el bug en la entrega final.
-- Comparar temporalmente remember y rememberSaveable al rotar con contador=5; capturar ambos resultados.
-- Explicar con palabras propias lo observado, las dificultades y por qué se corrigió.
+## Análisis del problema
 
-Fuente técnica: https://developer.android.com/develop/ui/compose/state-saving
+El problema de utilizar `mutableListOf` dentro de `remember` es que Compose no necesariamente detecta cuando se agrega o elimina un elemento de la lista.
+
+Esto puede hacer que los datos cambien, pero que la interfaz no se actualice correctamente.
+
+Para solucionar este problema se utiliza un estado observable y se reasigna la lista cada vez que se agrega un nuevo logro.
+
+## Diferencia entre remember y rememberSaveable
+
+`remember` permite conservar un valor durante las recomposiciones de la interfaz.
+
+Por otro lado, `rememberSaveable` también permite recuperar valores compatibles cuando se vuelve a crear la Activity, por ejemplo, al girar la pantalla del dispositivo.
+
+Esto resulta útil para evitar que el contador y otros datos de la interfaz se pierdan durante un cambio de orientación.
+
+Sin embargo, no reemplaza una base de datos para guardar información de forma permanente.
+
+## Uso de Modifier
+
+- `clip(CircleShape)`: permite dar una forma circular al avatar.
+- `background`: establece el color de fondo.
+- `fillMaxWidth`: permite que un componente ocupe todo el ancho disponible.
+- `padding`: agrega espacio entre los elementos.
+- `size`: permite establecer el tamaño de un componente.
+
+El orden de los modificadores es importante porque puede cambiar la apariencia final de los componentes.
+
+## Validaciones
+
+Se evita que el contador de publicaciones sea menor que cero. También se valida que el nombre y los nuevos logros no estén vacíos.
+
+Cuando se guarda un nombre vacío, la aplicación muestra el texto "Usuario sin nombre".
+
+## Animaciones
+
+Se utiliza `AnimatedVisibility` para mostrar u ocultar el formulario de edición del nombre.
+
+## Referencias
+
+[Android Developers - Guardar estados de la interfaz](https://developer.android.com/develop/ui/compose/state-saving)

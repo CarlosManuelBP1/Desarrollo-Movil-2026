@@ -1,14 +1,33 @@
-# CicloDeVidaDemo
+# Taller Clase 04 - Ciclo de vida
 
-Clase 04: cadena A → B → C, retorno de resultados, siete callbacks y conservación del contador.
+**Estudiante:** Carlos Manuel Botero Patiño
 
-## Abrir y ejecutar
-Abrir esta carpeta (la que contiene settings.gradle.kts) en Android Studio. Usar el JDK integrado de Android Studio y el SDK 37 instalado. Sincronizar Gradle y ejecutar app.
+## Descripción
 
-Compilar: `gradlew.bat assembleDebug`. Pruebas locales: `gradlew.bat testDebugUnitTest`.
+Aplicación desarrollada en Kotlin para comprender el ciclo de vida de las Activities en Android, la comunicación entre pantallas y la conservación de datos.
 
-## Entrega
-Revisar ANALISIS.md o ANALISIS_MVVM.md, y completar capturas y reflexión personal. Los casos esperados no son evidencia de ejecución.
+## Contenido
 
-## GitHub
-Crear un repositorio para esta carpeta. Incluir fuentes, Gradle Wrapper, README, análisis y capturas. El .gitignore excluye build, .gradle, .idea y local.properties. No subir el directorio padre de todos los talleres como si fuera una sola app.
+- Ciclo de vida de una Activity.
+- Registro de eventos mediante Logcat.
+- Navegación entre Activities.
+- Envío y recepción de datos mediante Intent.
+- Conservación del estado al girar la pantalla.
+- Uso de `onSaveInstanceState`.
+- Diferencias entre el inicio en frío y el regreso a una aplicación.
+
+## Funcionamiento
+
+La aplicación cuenta con tres Activities:
+
+- **Activity A:** permite modificar un contador y enviar datos a la Activity B.
+- **Activity B:** recibe los datos de A y permite enviar un valor a la Activity C.
+- **Activity C:** permite modificar el valor recibido y devolverlo a la Activity B.
+
+## Ejecución
+
+Abrir el proyecto en Android Studio y ejecutar la aplicación en un emulador o dispositivo Android.
+
+## Documentación
+
+[Análisis del taller](ANALISIS.md)

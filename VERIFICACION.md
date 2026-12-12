@@ -1,41 +1,54 @@
-# Verificación técnica — 12 de diciembre de 2026
+# Verificación de los talleres
 
-Se verificaron las fuentes con JBR 25 de Android Studio, Gradle 9.5 y el SDK Android 37 instalado. No se publicó ningún repositorio.
+Fecha: 12 de diciembre de 2026.
 
-| Proyecto | Resultado | Tests JUnit ejecutados | Fallos |
+## Resultados
+
+| Proyecto | Resultado | Pruebas unitarias | Fallos |
 |---|---|---:|---:|
-| MyApplication | APK debug generado | 1 | 0 |
-| MyApplication2 | APK debug generado | 1 | 0 |
-| Talleres | APK debug generado | 1 | 0 |
-| CicloDeVidaDemo | APK debug generado | 1 | 0 |
-| Parcial1 | APK debug generado | 1 | 0 |
-| PerfilUsuario | APK debug generado | 0 | 0 |
-| CatalogoMVVM | APK debug generado | 2 | 0 |
-| basic-android-kotlin-compose-training-unscramble-starter | APK debug generado | 2 | 0 |
-| KotlinBasico | Programa de consola ejecutado | 0 | 0 |
-| TallerClase02Kotlin | Programa de consola ejecutado | 4 | 0 |
-| TallerClase03Kotlin | Programa de consola ejecutado | 4 | 0 |
+| MyApplication | Compilación exitosa | 1 | 0 |
+| MyApplication2 | Compilación exitosa | 1 | 0 |
+| Talleres | Compilación exitosa | 1 | 0 |
+| CicloDeVidaDemo | Compilación exitosa | 1 | 0 |
+| Parcial1 | Compilación exitosa | 1 | 0 |
+| PerfilUsuario | Compilación exitosa | 0 | 0 |
+| CatalogoMVVM | Compilación exitosa | 2 | 0 |
+| Unscramble | Compilación exitosa | 2 | 0 |
+| KotlinBasico | Ejecución exitosa | 0 | 0 |
+| TallerClase02Kotlin | Ejecución exitosa | 4 | 0 |
+| TallerClase03Kotlin | Ejecución exitosa | 4 | 0 |
 
-## Alcance de las pruebas
+## Pruebas realizadas
 
-Las pruebas nuevas verifican límites de notas e IMC, promedio vacío y decimal, entrada inválida, tarifas de envío, inventario sin ventas inválidas, carga y favoritos del ViewModel, y lógica de Unscramble. Los proyectos originales también conservan sus pruebas de plantilla; pasar esas pruebas no equivale a una revisión exhaustiva de la interfaz. KotlinBasico se ejecutó completo y no tiene una suite JUnit propia.
+- Validación de notas e IMC.
+- Cálculo de promedios.
+- Validación de entradas de datos.
+- Cálculo de tarifas de envío.
+- Control de inventario.
+- Carga de datos y favoritos mediante ViewModel.
+- Lógica del juego Unscramble.
 
-PerfilUsuario se probó además en el emulador API 36: apertura, contador=5 conservado al rotar, nombre vacío y actualización de logros. Ver PerfilUsuario/VERIFICACION_EMULADOR.md y sus cuatro capturas. No se certifican pruebas manuales completas de todas las aplicaciones.
+Algunas pruebas unitarias corresponden a las pruebas predeterminadas de Android Studio.
 
-## Pendientes académicos
+## Pruebas en el emulador
 
-Completar las reflexiones personales, los experimentos comparativos con bugs temporales y las capturas pendientes indicadas en cada análisis. Para Clase 03 falta el documento externo que contiene las 15 preguntas; no se inventaron. Clase 10 está excluida.
+### Perfil de usuario
 
-Actualización documental: se incorporaron las respuestas del estudiante a la comparación e investigación de Clase 01 y a la mini-retro de Clase 03. Se verificó en Android Developers el uso de Kotlin por Google, incluido Maps. Estos apartados ya no están pendientes. Se corrigió la redacción y se precisó la distinción entre lenguajes, entornos de desarrollo y dispositivos compatibles, sin añadir experiencias personales no relatadas por el estudiante. No se modificó el código de las aplicaciones.
+- Visualización del perfil.
+- Conservación del contador al girar la pantalla.
+- Validación del nombre vacío.
+- Actualización de la lista de logros.
 
-## Organización
+Las evidencias se encuentran en la carpeta [capturas](PerfilUsuario/capturas/).
 
-Consultar LEEME_ORGANIZACION.md para la relación entre talleres, carpetas y repositorios. Los originales se preservaron en _respaldo_antes_de_organizar_20261212.
+### Catálogo MVVM
 
-## Comprobación adicional del catálogo MVVM
+Se instaló la aplicación y se comprobó que iniciara correctamente. Las pruebas manuales de navegación y favoritos están pendientes.
 
-El APK se instaló y MainActivity abrió en el emulador (am start: Status ok). No se completó una prueba manual de navegación/favoritos ni se obtuvo una captura de esa ejecución; esos comportamientos cuentan con la revisión de código y la prueba de ViewModel indicada arriba.
+## Actividades pendientes
 
-## Entregables guardados
+- Completar las capturas y experimentos solicitados en los talleres.
+- Completar el cuestionario de 15 preguntas de la Clase 03 cuando se disponga del documento.
+- Realizar la revisión por pares y completar las reflexiones pendientes.
 
-Se compararon 377 archivos de los proyectos con las fuentes probadas: no hubo diferencias. Los ocho APK debug están en APKs_Prueba; son archivos para instalar y probar, separados de los repositorios de código.
+Los resultados corresponden a las compilaciones y pruebas registradas hasta la fecha. No todas las aplicaciones cuentan todavía con pruebas manuales completas.

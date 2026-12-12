@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Activity B"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Received from A -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="#FFF3E0"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mensaje recibido desde Activity A:"
+                android:textSize="14sp"
+                android:textColor="#E65100"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvMensajeRecibidoA"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="(Ningún mensaje)"
+                android:textSize="18sp"
+                android:textColor="@android:color/black"
+                android:layout_marginTop="8dp" />
+        </LinearLayout>
+
+        <!-- Send to C & Result from C -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="#E1F5FE"
+            android:gravity="center">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Navegación: Activity B → Activity C (Ida y Vuelta de Datos)"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#0277BD"
+                android:textAlignment="center"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Valor entero inicial a enviar a C:"
+                android:textSize="14sp" />
+
+            <EditText
+                android:id="@+id/etValorParaC"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="10"
+                android:inputType="number"
+                android:textAlignment="center"
+                android:layout_marginBottom="12dp" />
+
+            <Button
+                android:id="@+id/btnIrActivityC"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Enviar Int a Activity C para editar"
+                android:backgroundTint="#0288D1"
+                android:layout_marginBottom="16dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Resultado devuelto por Activity C:"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#01579B" />
+
+            <TextView
+                android:id="@+id/tvResultadoC"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Esperando retorno de C..."
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#D81B60"
+                android:layout_marginTop="8dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

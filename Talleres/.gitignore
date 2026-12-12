@@ -1,0 +1,11 @@
+*.iml
+.gradle/
+.kotlin/
+.idea/
+local.properties
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+.agents/
+.codex/
+.DS_Store

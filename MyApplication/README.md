@@ -1,14 +1,23 @@
-# MyApplication
+# Taller Clase 01 - Mi primera aplicación Android
 
-Clase 01: saludo personal y función miPresentacion con salida en Logcat.
+**Estudiante:** Carlos Manuel Botero Patiño
 
-## Abrir y ejecutar
-Abrir esta carpeta (la que contiene settings.gradle.kts) en Android Studio. Usar el JDK integrado de Android Studio y el SDK 37 instalado. Sincronizar Gradle y ejecutar app.
+## Descripción
 
-Compilar: `gradlew.bat assembleDebug`. Pruebas locales: `gradlew.bat testDebugUnitTest`.
+Aplicación básica desarrollada en Kotlin utilizando Jetpack Compose, en la que se muestra un saludo con mi nombre y una presentación personal.
 
-## Entrega
-Revisar ANALISIS.md o ANALISIS_MVVM.md, y completar capturas y reflexión personal. Los casos esperados no son evidencia de ejecución.
+## Contenido
 
-## GitHub
-Crear un repositorio para esta carpeta. Incluir fuentes, Gradle Wrapper, README, análisis y capturas. El .gitignore excluye build, .gradle, .idea y local.properties. No subir el directorio padre de todos los talleres como si fuera una sola app.
+- Creación de un proyecto en Android Studio.
+- Uso de funciones y variables en Kotlin.
+- Creación de una interfaz con Jetpack Compose.
+- Uso de Logcat para visualizar la salida de una función.
+- Manejo de recursos de texto mediante `strings.xml`.
+
+## Ejecución
+
+Abrir el proyecto en Android Studio y ejecutar la aplicación en un emulador o dispositivo Android.
+
+## Documentación
+
+[Análisis del taller](ANALISIS.md)

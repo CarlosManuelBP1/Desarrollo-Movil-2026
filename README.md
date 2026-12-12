@@ -10,20 +10,20 @@ Repositorio de talleres y prácticas de la asignatura Programación para Disposi
 
 | Taller | Proyecto | Documentación |
 |---|---|---|
-| Kotlin básico: siete ejercicios | [KotlinBasico](KotlinBasico/) | [README](KotlinBasico/README.md) |
-| Clase 01: presentación personal | [MyApplication](MyApplication/) | [Análisis](MyApplication/ANALISIS.md) |
-| Clase 02: fundamentos de Kotlin | [TallerClase02Kotlin](TallerClase02Kotlin/) | [Análisis](TallerClase02Kotlin/ANALISIS.md) |
-| Clase 03: funciones y lambdas | [TallerClase03Kotlin](TallerClase03Kotlin/) | [Reflexión](TallerClase03Kotlin/README.md) · [Respuestas](TallerClase03Kotlin/RESPUESTAS.md) |
-| Clase 04: ciclo de vida | [CicloDeVidaDemo](CicloDeVidaDemo/) | [Análisis](CicloDeVidaDemo/ANALISIS.md) |
-| Clase 05: perfil con Compose | [PerfilUsuario](PerfilUsuario/) | [Análisis](PerfilUsuario/ANALISIS.md) · [Evidencias](PerfilUsuario/capturas/) |
-| Clase 06: catálogo y navegación | [Parcial1](Parcial1/) | [Análisis](Parcial1/ANALISIS.md) |
-| Clase 08: catálogo MVVM | [CatalogoMVVM](CatalogoMVVM/) | [Análisis](CatalogoMVVM/ANALISIS_MVVM.md) |
+| Kotlin básico: siete ejercicios | [00-Kotlin-Basico](00-Kotlin-Basico/) | [README](00-Kotlin-Basico/README.md) |
+| Clase 01: presentación personal | [01-Mi-Primera-App](01-Mi-Primera-App/) | [Análisis](01-Mi-Primera-App/ANALISIS.md) |
+| Clase 02: fundamentos de Kotlin | [02-Fundamentos-Kotlin](02-Fundamentos-Kotlin/) | [Análisis](02-Fundamentos-Kotlin/ANALISIS.md) |
+| Clase 03: funciones y lambdas | [03-Funciones-POO-Lambdas](03-Funciones-POO-Lambdas/) | [Reflexión](03-Funciones-POO-Lambdas/README.md) · [Respuestas](03-Funciones-POO-Lambdas/RESPUESTAS.md) |
+| Clase 04: ciclo de vida | [04-Ciclo-de-Vida](04-Ciclo-de-Vida/) | [Análisis](04-Ciclo-de-Vida/ANALISIS.md) |
+| Clase 05: perfil con Compose | [05-Perfil-Jetpack-Compose](05-Perfil-Jetpack-Compose/) | [Análisis](05-Perfil-Jetpack-Compose/ANALISIS.md) · [Evidencias](05-Perfil-Jetpack-Compose/capturas/) |
+| Clase 06: catálogo y navegación | [06-Catalogo-Superheroes](06-Catalogo-Superheroes/) | [Análisis](06-Catalogo-Superheroes/ANALISIS.md) |
+| Clase 08: catálogo MVVM | [08-Catalogo-MVVM](08-Catalogo-MVVM/) | [Análisis](08-Catalogo-MVVM/ANALISIS_MVVM.md) |
 
 ## Prácticas adicionales
 
-- [MyApplication2](MyApplication2/): práctica de variables y estado.
-- [Talleres](Talleres/): ejercicios básicos de Kotlin en Android.
-- [Unscramble](basic-android-kotlin-compose-training-unscramble-starter/): juego de palabras con ViewModel basado en el proyecto de Android Developers.
+- [Practica-Variables](Practica-Variables/): práctica de variables y estado.
+- [Practica-Kotlin-Android](Practica-Kotlin-Android/): ejercicios básicos de Kotlin en Android.
+- [Unscramble](Practica-Unscramble/): juego de palabras con ViewModel basado en el proyecto de Android Developers.
 
 ## Herramientas utilizadas
 

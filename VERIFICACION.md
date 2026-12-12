@@ -6,17 +6,17 @@ Fecha: 12 de diciembre de 2026.
 
 | Proyecto | Resultado | Pruebas unitarias | Fallos |
 |---|---|---:|---:|
-| MyApplication | Compilación exitosa | 1 | 0 |
-| MyApplication2 | Compilación exitosa | 1 | 0 |
-| Talleres | Compilación exitosa | 1 | 0 |
-| CicloDeVidaDemo | Compilación exitosa | 1 | 0 |
-| Parcial1 | Compilación exitosa | 1 | 0 |
-| PerfilUsuario | Compilación exitosa | 0 | 0 |
-| CatalogoMVVM | Compilación exitosa | 2 | 0 |
+| 01-Mi-Primera-App | Compilación exitosa | 1 | 0 |
+| Practica-Variables | Compilación exitosa | 1 | 0 |
+| Practica-Kotlin-Android | Compilación exitosa | 1 | 0 |
+| 04-Ciclo-de-Vida | Compilación exitosa | 1 | 0 |
+| 06-Catalogo-Superheroes | Compilación exitosa | 1 | 0 |
+| 05-Perfil-Jetpack-Compose | Compilación exitosa | 0 | 0 |
+| 08-Catalogo-MVVM | Compilación exitosa | 2 | 0 |
 | Unscramble | Compilación exitosa | 2 | 0 |
-| KotlinBasico | Ejecución exitosa | 0 | 0 |
-| TallerClase02Kotlin | Ejecución exitosa | 4 | 0 |
-| TallerClase03Kotlin | Ejecución exitosa | 4 | 0 |
+| 00-Kotlin-Basico | Ejecución exitosa | 0 | 0 |
+| 02-Fundamentos-Kotlin | Ejecución exitosa | 4 | 0 |
+| 03-Funciones-POO-Lambdas | Ejecución exitosa | 4 | 0 |
 
 ## Pruebas realizadas
 
@@ -39,7 +39,7 @@ Algunas pruebas unitarias corresponden a las pruebas predeterminadas de Android 
 - Validación del nombre vacío.
 - Actualización de la lista de logros.
 
-Las evidencias se encuentran en la carpeta [capturas](PerfilUsuario/capturas/).
+Las evidencias se encuentran en la carpeta [capturas](05-Perfil-Jetpack-Compose/capturas/).
 
 ### Catálogo MVVM
 

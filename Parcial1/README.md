@@ -1,14 +1,34 @@
-# Parcial1
+# Taller Clase 06 - Catálogo de superhéroes
 
-Clase 06: catálogo de 12 personajes, tres categorías derivadas, búsqueda, detalles, favoritos y navegación sin duplicados consecutivos.
+**Estudiante:** Carlos Manuel Botero Patiño
 
-## Abrir y ejecutar
-Abrir esta carpeta (la que contiene settings.gradle.kts) en Android Studio. Usar el JDK integrado de Android Studio y el SDK 37 instalado. Sincronizar Gradle y ejecutar app.
+## Descripción
 
-Compilar: `gradlew.bat assembleDebug`. Pruebas locales: `gradlew.bat testDebugUnitTest`.
+Aplicación desarrollada en Kotlin y Jetpack Compose que permite consultar un catálogo de personajes de Marvel y DC, visualizar sus características y seleccionar personajes favoritos.
 
-## Entrega
-Revisar ANALISIS.md o ANALISIS_MVVM.md, y completar capturas y reflexión personal. Los casos esperados no son evidencia de ejecución.
+## Funcionalidades
 
-## GitHub
-Crear un repositorio para esta carpeta. Incluir fuentes, Gradle Wrapper, README, análisis y capturas. El .gitignore excluye build, .gradle, .idea y local.properties. No subir el directorio padre de todos los talleres como si fuera una sola app.
+- Catálogo de 12 personajes.
+- Búsqueda por nombre.
+- Filtros por universo y clasificación entre héroes y villanos.
+- Visualización de imágenes y superpoderes.
+- Pantalla de información detallada.
+- Registro y visualización de personajes favoritos.
+- Navegación entre pantallas.
+
+## Conceptos utilizados
+
+- Listas con LazyColumn.
+- Componentes reutilizables.
+- Navigation Compose.
+- Manejo de estados con rememberSaveable.
+- Filtrado de listas.
+- Carga de imágenes mediante Coil.
+
+## Ejecución
+
+Abrir el proyecto en Android Studio y ejecutar la aplicación en un emulador o dispositivo Android. Se requiere conexión a Internet para cargar las imágenes de los personajes.
+
+## Documentación
+
+[Análisis del taller](ANALISIS.md)

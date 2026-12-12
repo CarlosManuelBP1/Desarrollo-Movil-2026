@@ -15,7 +15,12 @@ import androidx.compose.ui.unit.dp
 fun miPresentacion(): String {
  val nombre = "Carlos Manuel Botero Patiño"
  val programa = "Ingeniería de Sistemas y Computación"
- return "Soy $nombre, estudiante de $programa en la Universidad de Caldas".also { println(it) }
+ val mensaje = "Soy $nombre, estudiante de $programa en la Universidad de Caldas"
+
+ println(mensaje)
+ android.util.Log.i("MiPresentacion", mensaje)
+
+ return mensaje
 }
 class MainActivity : ComponentActivity() {
  override fun onCreate(savedInstanceState: Bundle?) {

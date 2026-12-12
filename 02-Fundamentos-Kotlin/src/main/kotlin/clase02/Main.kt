@@ -12,10 +12,11 @@ fun edadSegura(entrada: String?): Int? = entrada?.trim()?.toIntOrNull()?.takeIf 
 
 fun variablesYTipos() {
  val nombre: String = "Carlos Manuel Botero Patiño"
- var edad: Int = 20 // Dato de ejemplo: reemplazar por la edad actual.
- val estatura: Double = 1.75 // Dato de ejemplo.
+ var edad: Int = 25
+ val estatura: Double = 1.83
  val esEstudiante: Boolean = true
  val inicial: Char = 'C'
+
  println("$nombre ($inicial), $edad años, $estatura m, estudiante: $esEstudiante")
  edad++
  println("Edad incrementada: $edad")
@@ -27,6 +28,7 @@ fun variablesYTipos() {
 }
 fun nullSafety() {
  val apodo: String? = null
+
  println("Longitud: "+(apodo?.length ?: 0))
  // Experimento aislado: el fallo se captura para permitir ejecutar el resto del taller.
  try { println(apodo!!.length) } catch(error: NullPointerException) { println("Error observado con !!: "+error.javaClass.name) }

@@ -1,14 +1,38 @@
-# CatalogoMVVM
+# Taller Clase 08 - Arquitectura MVVM
 
-Clase 08: evolución del catálogo a ViewModel y StateFlow, carga simulada de un segundo, favoritos y detalle compartidos.
+**Estudiante:** Carlos Manuel Botero Patiño
 
-## Abrir y ejecutar
-Abrir esta carpeta (la que contiene settings.gradle.kts) en Android Studio. Usar el JDK integrado de Android Studio y el SDK 37 instalado. Sincronizar Gradle y ejecutar app.
+## Descripción
 
-Compilar: `gradlew.bat assembleDebug`. Pruebas locales: `gradlew.bat testDebugUnitTest`.
+Aplicación desarrollada en Kotlin y Jetpack Compose a partir del catálogo de personajes de la Clase 06, incorporando la arquitectura MVVM para separar la interfaz gráfica de la lógica y el manejo de los datos.
 
-## Entrega
-Revisar ANALISIS.md o ANALISIS_MVVM.md, y completar capturas y reflexión personal. Los casos esperados no son evidencia de ejecución.
+## Funcionalidades
 
-## GitHub
-Crear un repositorio para esta carpeta. Incluir fuentes, Gradle Wrapper, README, análisis y capturas. El .gitignore excluye build, .gradle, .idea y local.properties. No subir el directorio padre de todos los talleres como si fuera una sola app.
+- Catálogo de 12 personajes de Marvel y DC.
+- Búsqueda de personajes por nombre.
+- Visualización de información detallada.
+- Selección y filtrado de personajes favoritos.
+- Contador de favoritos.
+- Simulación de carga de datos.
+- Conservación del estado al girar la pantalla.
+- Actualización de favoritos entre la lista y el detalle.
+
+## Conceptos utilizados
+
+- Arquitectura MVVM.
+- ViewModel.
+- StateFlow y MutableStateFlow.
+- Corrutinas de Kotlin.
+- Navigation Compose.
+- Manejo de estados.
+- Pruebas unitarias.
+
+## Ejecución
+
+Abrir el proyecto en Android Studio y ejecutar la aplicación en un emulador o dispositivo Android.
+
+Se requiere conexión a Internet para visualizar las imágenes de los personajes.
+
+## Documentación
+
+[Análisis de la arquitectura MVVM](ANALISIS_MVVM.md)
